@@ -10,11 +10,9 @@
 
 ## 화면
 
-| 실제 폰: 설정 (어두운 화면 색) | 카페 | 보호 화면 1단계 | 보호 화면 2단계 |
+| 카페 | 집중 중 | 노트 | 놀이 |
 |---|---|---|---|
-| <img src="shot-phone-settings.webp" width="200"> | <img src="shot-cafe.png" width="200"> | <img src="shot-dimmed.png" width="200"> | <img src="shot-clock.png" width="200"> |
-
-첫 번째는 실제 폰(Android Chrome, 홈 화면 아이콘으로 연 것)의 화면이고, 나머지 셋은 폰 크기로 맞춘 컴퓨터 브라우저의 화면입니다.
+| <img src="shot-setup.png" width="200"> | <img src="shot-cafe.png" width="200"> | <img src="shot-notes.png" width="200"> | <img src="shot-play.png" width="200"> |
 
 ## 사용 방법
 
@@ -35,7 +33,7 @@
 | 탭 | 하는 일 |
 |---|---|
 | 카페 | 타이머와 카페 장면, 이번 목표 |
-| 노트 | 할 일과 메모 |
+| 노트 | 할 일, 메모, 마감 |
 | 상점 | 모은 원두로 사는 것들 |
 | 놀이 | 쉬는 동안의 손장난: 커피콩 갈기, 포장 스티커, 싱잉볼, 커피콩 골라내기 |
 | 기록 | 그동안 집중한 기록 |
@@ -48,6 +46,10 @@
 - **거기서 5분 뒤**: 검은 바탕에 남은 시간만 남고, 1분마다 자리를 조금씩 옮깁니다.
 - 화면을 건드리면 바로 돌아옵니다. 이 첫 터치는 깨우기만 하고 아무것도 누르지 않습니다.
 - 시간은 **설정**에서 바꾸거나 끌 수 있습니다.
+
+| 2분 뒤 | 거기서 5분 뒤 |
+|---|---|
+| <img src="shot-dimmed.png" width="200"> | <img src="shot-clock.png" width="200"> |
 
 ### 설정
 
